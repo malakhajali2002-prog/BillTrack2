@@ -1,0 +1,25 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Apis",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/BillTrack2.Presentation/bin/Debug/net11.0/BillTrack2.Presentation.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/BillTrack2.Presentation",
+            "stopAtEntry": false,
+            // "serverReadyAction": {
+            //     "action": "openExternally", \\run علشان ما يفتح البراوسر لما اعمل 
+            //     "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+            // },
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development"
+            }
+        }
+    ]
+}

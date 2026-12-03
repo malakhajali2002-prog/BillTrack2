@@ -1,0 +1,12 @@
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\bin\Debug\net11.0\BillTrack2.Application.deps.json
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\bin\Debug\net11.0\BillTrack2.Application.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\bin\Debug\net11.0\BillTrack2.Application.pdb
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.AssemblyInfoInputs.cache
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.AssemblyInfo.cs
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.csproj.CoreCompileInputs.cache
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\refint\BillTrack2.Application.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrack2.Application.pdb
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\ref\BillTrack2.Application.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Application\obj\Debug\net11.0\BillTrac.EDEF4726.Up2Date

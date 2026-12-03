@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BillTrack2.Application/BillTrack2.Application.csproj" />
+  <Project Path="BillTrack2.Domain/BillTrack2.Domain.csproj" />
+  <Project Path="BillTrack2.Infrastructure/BillTrack2.Infrastructure.csproj" />
+  <Project Path="BillTrack2.Presentation/BillTrack2.Presentation.csproj" />
+</Solution>

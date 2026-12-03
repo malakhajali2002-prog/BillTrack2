@@ -1,0 +1,11 @@
+@BillTrack2.Presentation_HostAddress = http://localhost:5020
+
+GET {{BillTrack2.Presentation_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{BillTrack2.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

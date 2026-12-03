@@ -1,0 +1,12 @@
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\bin\Debug\net11.0\BillTrack2.Infrastructure.deps.json
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\bin\Debug\net11.0\BillTrack2.Infrastructure.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\bin\Debug\net11.0\BillTrack2.Infrastructure.pdb
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.AssemblyInfo.cs
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\refint\BillTrack2.Infrastructure.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrack2.Infrastructure.pdb
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\ref\BillTrack2.Infrastructure.dll
+C:\Users\malak\OneDrive\Desktop\BillTrack2\BillTrack2.Infrastructure\obj\Debug\net11.0\BillTrac.AFB62F26.Up2Date
