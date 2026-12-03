@@ -17,7 +17,7 @@ public class WeatherForecastController : ControllerBase
     {
         try
         {
-            return Ok(Enumerable.Range(1, 5).Select(index => new WeatherForecast // error200 برجع اذا في بيانات
+            return Ok(Enumerable.Range(1, 5).Select(index => new WeatherForecast
             {
                 Date = DateOnly.FromDateTime(DateTime.Now.AddDays(index)),
                 TemperatureC = Random.Shared.Next(-20, 55),
